@@ -1,6 +1,6 @@
 {
   "name": "pi-devtools",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Use a live Chrome from pi for research, authenticated websites, interaction, and application debugging.",
   "type": "module",
   "license": "MIT",
@@ -33,10 +33,10 @@
     "proper-lockfile": "^4.1.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/proper-lockfile": "^4.1.4",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "pi": {
     "extensions": [
